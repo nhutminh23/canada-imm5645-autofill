@@ -1,0 +1,166 @@
+{
+  "input_pdf": "imm5645e_unlocked.pdf",
+  "output_pdf": "output/imm5645e_filled_test.pdf",
+  "form": {
+    "application_type": "Visitor",
+    "section_a": {
+      "applicant": {
+        "name": "NGUYEN VAN A",
+        "dob": "1990-01-15",
+        "cob": "Viet Nam",
+        "address": "123 Le Loi, District 1, Ho Chi Minh City, Viet Nam",
+        "occupation": "Software Engineer",
+        "marital_status": "Single"
+      },
+      "spouse": {
+        "name": "TRAN THI B",
+        "dob": "1992-03-20",
+        "cob": "Viet Nam",
+        "address": "123 Le Loi, District 1, Ho Chi Minh City, Viet Nam",
+        "occupation": "Teacher",
+        "marital_status": "Married-physically present",
+        "will_accompany_to_canada": true
+      },
+      "mother": {
+        "name": "LE THI C",
+        "dob": "1965-05-10",
+        "cob": "Viet Nam",
+        "address": "Da Nang, Viet Nam",
+        "occupation": "Retired",
+        "marital_status": "Married",
+        "will_accompany_to_canada": true
+      },
+      "father": {
+        "name": "NGUYEN VAN D",
+        "dob": "1960-09-11",
+        "cob": "Viet Nam",
+        "address": "Da Nang, Viet Nam",
+        "occupation": "Retired",
+        "marital_status": "Married",
+        "will_accompany_to_canada": true
+      }
+    },
+    "section_b_children": [
+      {
+        "name": "SectionB Child 1 Name",
+        "marital_status": "Single",
+        "relationship": "Son",
+        "dob": "2005-01-01",
+        "cob": "Viet Nam",
+        "address": "Ho Chi Minh City, Viet Nam",
+        "occupation": "Student",
+        "will_accompany_to_canada": true
+      },
+      {
+        "name": "SectionB Child 2 Name",
+        "marital_status": "Single",
+        "relationship": "Daughter",
+        "dob": "2007-03-01",
+        "cob": "Viet Nam",
+        "address": "Ho Chi Minh City, Viet Nam",
+        "occupation": "Student",
+        "will_accompany_to_canada": false
+      },
+      {
+        "name": "SectionB Child 3 Name",
+        "marital_status": "Single",
+        "relationship": "Son",
+        "dob": "2009-06-01",
+        "cob": "Viet Nam",
+        "address": "Ho Chi Minh City, Viet Nam",
+        "occupation": "Student",
+        "will_accompany_to_canada": true
+      },
+      {
+        "name": "SectionB Child 4 Name",
+        "marital_status": "Single",
+        "relationship": "Daughter",
+        "dob": "2011-08-01",
+        "cob": "Viet Nam",
+        "address": "Ho Chi Minh City, Viet Nam",
+        "occupation": "Student",
+        "will_accompany_to_canada": false
+      }
+    ],
+    "section_c_children": [
+      {
+        "name": "SectionC Child 1 Name",
+        "marital_status": "Single",
+        "relationship": "Son",
+        "dob": "2012-01-01",
+        "cob": "Viet Nam",
+        "address": "Ho Chi Minh City, Viet Nam",
+        "occupation": "Student",
+        "will_accompany_to_canada": true
+      },
+      {
+        "name": "SectionC Child 2 Name",
+        "marital_status": "Single",
+        "relationship": "Daughter",
+        "dob": "2013-02-02",
+        "cob": "Viet Nam",
+        "address": "Ho Chi Minh City, Viet Nam",
+        "occupation": "Student",
+        "will_accompany_to_canada": true
+      },
+      {
+        "name": "SectionC Child 3 Name",
+        "marital_status": "Single",
+        "relationship": "Son",
+        "dob": "2014-03-03",
+        "cob": "Viet Nam",
+        "address": "Ho Chi Minh City, Viet Nam",
+        "occupation": "Student",
+        "will_accompany_to_canada": false
+      },
+      {
+        "name": "SectionC Child 4 Name",
+        "marital_status": "Single",
+        "relationship": "Daughter",
+        "dob": "2015-04-04",
+        "cob": "Viet Nam",
+        "address": "Ho Chi Minh City, Viet Nam",
+        "occupation": "Student",
+        "will_accompany_to_canada": true
+      },
+      {
+        "name": "SectionC Child 5 Name",
+        "marital_status": "Single",
+        "relationship": "Son",
+        "dob": "2016-05-05",
+        "cob": "Viet Nam",
+        "address": "Ho Chi Minh City, Viet Nam",
+        "occupation": "Student",
+        "will_accompany_to_canada": false
+      },
+      {
+        "name": "SectionC Child 6 Name",
+        "marital_status": "Single",
+        "relationship": "Daughter",
+        "dob": "2017-06-06",
+        "cob": "Viet Nam",
+        "address": "Ho Chi Minh City, Viet Nam",
+        "occupation": "Student",
+        "will_accompany_to_canada": true
+      },
+      {
+        "name": "SectionC Child 7 Name",
+        "marital_status": "Single",
+        "relationship": "Son",
+        "dob": "2018-07-07",
+        "cob": "Viet Nam",
+        "address": "Ho Chi Minh City, Viet Nam",
+        "occupation": "Student",
+        "will_accompany_to_canada": true
+      }
+    ],
+    "signatures": {
+      "section_a_signature": "NGUYEN VAN A",
+      "section_a_date": "2026-03-23",
+      "section_b_signature": "NGUYEN VAN A",
+      "section_b_date": "2026-03-23",
+      "section_c_signature": "NGUYEN VAN A",
+      "section_c_date": "2026-03-23"
+    }
+  }
+}

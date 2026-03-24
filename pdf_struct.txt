@@ -1,0 +1,555 @@
+1. IMM_5645[0].page1[0].Subform1[0].Visitor[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+2. IMM_5645[0].page1[0].Subform1[0].Worker[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+3. IMM_5645[0].page1[0].Subform1[0].Student[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+4. IMM_5645[0].page1[0].Subform1[0].Other[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+5. IMM_5645[0].page1[0].SectionA[0].Applicant[0].AppName[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+6. IMM_5645[0].page1[0].SectionA[0].Applicant[0].AppDOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+7. IMM_5645[0].page1[0].SectionA[0].Applicant[0].AppCOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+8. IMM_5645[0].page1[0].SectionA[0].Applicant[0].AppAddress[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+9. IMM_5645[0].page1[0].SectionA[0].Applicant[0].AppOccupation[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+10. IMM_5645[0].page1[0].SectionA[0].Applicant[0].ChildMStatus[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+11. IMM_5645[0].page1[0].SectionA[0].Spouse[0].SpouseName[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+12. IMM_5645[0].page1[0].SectionA[0].Spouse[0].SpouseDOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+13. IMM_5645[0].page1[0].SectionA[0].Spouse[0].SpouseCOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+14. IMM_5645[0].page1[0].SectionA[0].Spouse[0].SpouseAddress[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+15. IMM_5645[0].page1[0].SectionA[0].Spouse[0].SpouseOccupation[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+16. IMM_5645[0].page1[0].SectionA[0].Spouse[0].SpouseYes[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+17. IMM_5645[0].page1[0].SectionA[0].Spouse[0].SpouseNo[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+18. IMM_5645[0].page1[0].SectionA[0].Spouse[0].ChildMStatus[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+19. IMM_5645[0].page1[0].SectionA[0].Mother[0].MotherName[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+20. IMM_5645[0].page1[0].SectionA[0].Mother[0].MotherDOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+21. IMM_5645[0].page1[0].SectionA[0].Mother[0].MotherCOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+22. IMM_5645[0].page1[0].SectionA[0].Mother[0].MotherAddress[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+23. IMM_5645[0].page1[0].SectionA[0].Mother[0].MotherOccupation[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+24. IMM_5645[0].page1[0].SectionA[0].Mother[0].MotherYes[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+25. IMM_5645[0].page1[0].SectionA[0].Mother[0].MotherNo[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+26. IMM_5645[0].page1[0].SectionA[0].Mother[0].ChildMStatus[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+27. IMM_5645[0].page1[0].SectionA[0].Father[0].FatherName[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+28. IMM_5645[0].page1[0].SectionA[0].Father[0].FatherDOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+29. IMM_5645[0].page1[0].SectionA[0].Father[0].FatherCOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+30. IMM_5645[0].page1[0].SectionA[0].Father[0].FatherAddress[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+31. IMM_5645[0].page1[0].SectionA[0].Father[0].FatherOccupation[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+32. IMM_5645[0].page1[0].SectionA[0].Father[0].FatherYes[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+33. IMM_5645[0].page1[0].SectionA[0].Father[0].FatherNo[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+34. IMM_5645[0].page1[0].SectionA[0].Father[0].ChildMStatus[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+35. IMM_5645[0].page1[0].SectionA[0].#subform[5].SectionAsignature[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+36. IMM_5645[0].page1[0].SectionA[0].#subform[5].SectionAdate[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+37. IMM_5645[0].page1[0].SectionB[0].Child[0].ChildName[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+38. IMM_5645[0].page1[0].SectionB[0].Child[0].ChildMStatus[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+39. IMM_5645[0].page1[0].SectionB[0].Child[0].ChildRelationship[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+40. IMM_5645[0].page1[0].SectionB[0].Child[0].ChildDOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+41. IMM_5645[0].page1[0].SectionB[0].Child[0].ChildCOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+42. IMM_5645[0].page1[0].SectionB[0].Child[0].ChildAddress[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+43. IMM_5645[0].page1[0].SectionB[0].Child[0].ChildOccupation[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+44. IMM_5645[0].page1[0].SectionB[0].Child[0].ChildYes[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+45. IMM_5645[0].page1[0].SectionB[0].Child[0].ChildNo[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+46. IMM_5645[0].page1[0].SectionB[0].Child[1].ChildName[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+47. IMM_5645[0].page1[0].SectionB[0].Child[1].ChildMStatus[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+48. IMM_5645[0].page1[0].SectionB[0].Child[1].ChildRelationship[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+49. IMM_5645[0].page1[0].SectionB[0].Child[1].ChildDOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+50. IMM_5645[0].page1[0].SectionB[0].Child[1].ChildCOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+51. IMM_5645[0].page1[0].SectionB[0].Child[1].ChildAddress[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+52. IMM_5645[0].page1[0].SectionB[0].Child[1].ChildOccupation[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+53. IMM_5645[0].page1[0].SectionB[0].Child[1].ChildYes[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+54. IMM_5645[0].page1[0].SectionB[0].Child[1].ChildNo[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+55. IMM_5645[0].page1[0].SectionB[0].Child[2].ChildName[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+56. IMM_5645[0].page1[0].SectionB[0].Child[2].ChildMStatus[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+57. IMM_5645[0].page1[0].SectionB[0].Child[2].ChildRelationship[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+58. IMM_5645[0].page1[0].SectionB[0].Child[2].ChildDOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+59. IMM_5645[0].page1[0].SectionB[0].Child[2].ChildCOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+60. IMM_5645[0].page1[0].SectionB[0].Child[2].ChildAddress[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+61. IMM_5645[0].page1[0].SectionB[0].Child[2].ChildOccupation[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+62. IMM_5645[0].page1[0].SectionB[0].Child[2].ChildYes[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+63. IMM_5645[0].page1[0].SectionB[0].Child[2].ChildNo[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+64. IMM_5645[0].page1[0].SectionB[0].Child[3].ChildName[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+65. IMM_5645[0].page1[0].SectionB[0].Child[3].ChildMStatus[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+66. IMM_5645[0].page1[0].SectionB[0].Child[3].ChildRelationship[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+67. IMM_5645[0].page1[0].SectionB[0].Child[3].ChildDOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+68. IMM_5645[0].page1[0].SectionB[0].Child[3].ChildCOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+69. IMM_5645[0].page1[0].SectionB[0].Child[3].ChildAddress[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+70. IMM_5645[0].page1[0].SectionB[0].Child[3].ChildOccupation[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+71. IMM_5645[0].page1[0].SectionB[0].Child[3].ChildYes[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+72. IMM_5645[0].page1[0].SectionB[0].Child[3].ChildNo[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+73. IMM_5645[0].page1[0].SectionB[0].#subform[5].#subform[6].SectionBsignature[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+74. IMM_5645[0].page1[0].SectionB[0].#subform[5].#subform[6].SectionBdate[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+75. IMM_5645[0].page1[0].SectionC[0].Child[0].ChildName[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+76. IMM_5645[0].page1[0].SectionC[0].Child[0].ChildMStatus[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+77. IMM_5645[0].page1[0].SectionC[0].Child[0].ChildRelationship[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+78. IMM_5645[0].page1[0].SectionC[0].Child[0].ChildDOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+79. IMM_5645[0].page1[0].SectionC[0].Child[0].ChildCOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+80. IMM_5645[0].page1[0].SectionC[0].Child[0].ChildAddress[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+81. IMM_5645[0].page1[0].SectionC[0].Child[0].ChildOccupation[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+82. IMM_5645[0].page1[0].SectionC[0].Child[0].ChildYes[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+83. IMM_5645[0].page1[0].SectionC[0].Child[0].ChildNo[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+84. IMM_5645[0].page1[0].SectionC[0].Child[1].ChildMStatus[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+85. IMM_5645[0].page1[0].SectionC[0].Child[1].ChildRelationship[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+86. IMM_5645[0].page1[0].SectionC[0].Child[1].ChildDOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+87. IMM_5645[0].page1[0].SectionC[0].Child[1].ChildCOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+88. IMM_5645[0].page1[0].SectionC[0].Child[1].ChildAddress[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+89. IMM_5645[0].page1[0].SectionC[0].Child[1].ChildOccupation[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+90. IMM_5645[0].page1[0].SectionC[0].Child[1].ChildYes[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+91. IMM_5645[0].page1[0].SectionC[0].Child[1].ChildNo[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+92. IMM_5645[0].page1[0].SectionC[0].Child[1].ChildName[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+93. IMM_5645[0].page1[0].SectionC[0].Child[2].ChildName[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+94. IMM_5645[0].page1[0].SectionC[0].Child[2].ChildMStatus[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+95. IMM_5645[0].page1[0].SectionC[0].Child[2].ChildRelationship[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+96. IMM_5645[0].page1[0].SectionC[0].Child[2].ChildDOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+97. IMM_5645[0].page1[0].SectionC[0].Child[2].ChildCOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+98. IMM_5645[0].page1[0].SectionC[0].Child[2].ChildAddress[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+99. IMM_5645[0].page1[0].SectionC[0].Child[2].ChildOccupation[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+100. IMM_5645[0].page1[0].SectionC[0].Child[2].ChildYes[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+101. IMM_5645[0].page1[0].SectionC[0].Child[2].ChildNo[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+102. IMM_5645[0].page1[0].SectionC[0].Child[3].ChildName[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+103. IMM_5645[0].page1[0].SectionC[0].Child[3].ChildMStatus[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+104. IMM_5645[0].page1[0].SectionC[0].Child[3].ChildRelationship[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+105. IMM_5645[0].page1[0].SectionC[0].Child[3].ChildDOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+106. IMM_5645[0].page1[0].SectionC[0].Child[3].ChildCOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+107. IMM_5645[0].page1[0].SectionC[0].Child[3].ChildAddress[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+108. IMM_5645[0].page1[0].SectionC[0].Child[3].ChildOccupation[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+109. IMM_5645[0].page1[0].SectionC[0].Child[3].ChildYes[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+110. IMM_5645[0].page1[0].SectionC[0].Child[3].ChildNo[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+111. IMM_5645[0].page1[0].SectionC[0].Child[4].ChildName[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+112. IMM_5645[0].page1[0].SectionC[0].Child[4].ChildMStatus[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+113. IMM_5645[0].page1[0].SectionC[0].Child[4].ChildRelationship[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+114. IMM_5645[0].page1[0].SectionC[0].Child[4].ChildDOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+115. IMM_5645[0].page1[0].SectionC[0].Child[4].ChildCOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+116. IMM_5645[0].page1[0].SectionC[0].Child[4].ChildAddress[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+117. IMM_5645[0].page1[0].SectionC[0].Child[4].ChildOccupation[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+118. IMM_5645[0].page1[0].SectionC[0].Child[4].ChildYes[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+119. IMM_5645[0].page1[0].SectionC[0].Child[4].ChildNo[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+120. IMM_5645[0].page1[0].SectionC[0].Child[5].ChildName[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+121. IMM_5645[0].page1[0].SectionC[0].Child[5].ChildMStatus[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+122. IMM_5645[0].page1[0].SectionC[0].Child[5].ChildRelationship[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+123. IMM_5645[0].page1[0].SectionC[0].Child[5].ChildDOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+124. IMM_5645[0].page1[0].SectionC[0].Child[5].ChildCOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+125. IMM_5645[0].page1[0].SectionC[0].Child[5].ChildAddress[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+126. IMM_5645[0].page1[0].SectionC[0].Child[5].ChildOccupation[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+127. IMM_5645[0].page1[0].SectionC[0].Child[5].ChildYes[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+128. IMM_5645[0].page1[0].SectionC[0].Child[5].ChildNo[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+129. IMM_5645[0].page1[0].SectionC[0].Child[6].ChildName[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+130. IMM_5645[0].page1[0].SectionC[0].Child[6].ChildMStatus[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+131. IMM_5645[0].page1[0].SectionC[0].Child[6].ChildRelationship[0]
+   Loại: Dropdown
+   Giá trị hiện tại: None
+
+132. IMM_5645[0].page1[0].SectionC[0].Child[6].ChildDOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+133. IMM_5645[0].page1[0].SectionC[0].Child[6].ChildCOB[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+134. IMM_5645[0].page1[0].SectionC[0].Child[6].ChildAddress[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+135. IMM_5645[0].page1[0].SectionC[0].Child[6].ChildOccupation[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+136. IMM_5645[0].page1[0].SectionC[0].Child[6].ChildYes[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+137. IMM_5645[0].page1[0].SectionC[0].Child[6].ChildNo[0]
+   Loại: Hộp kiểm / Radio (Checkbox)
+   Giá trị hiện tại: /Off
+
+138. IMM_5645[0].page1[0].SectionC[0].#subform[8].SectionCsignature[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None
+
+139. IMM_5645[0].page1[0].SectionC[0].#subform[8].SectionCdate[0]
+   Loại: Ô nhập chữ (Text)
+   Giá trị hiện tại: None

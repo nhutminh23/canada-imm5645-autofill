@@ -1,0 +1,42 @@
+# ===== SECRETS (QUAN TRỌNG - KHÔNG BAO GIỜ PUSH) =====
+.env
+*.key
+*.pem
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ===== Virtual environments =====
+myenv/
+venv/
+.venv/
+env/
+
+# ===== Runtime data (hồ sơ visa người dùng) =====
+system_prompt.txt
+
+# ===== Database =====
+*.db
+
+# ===== AI/Tools local index =====
+.gitnexus/
+.brain/
+
+# ===== Editor & OS =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+Thumbs.db
+.DS_Store
+
+# ===== Logs =====
+*.log
+logs/
